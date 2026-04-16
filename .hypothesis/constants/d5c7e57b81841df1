@@ -1,0 +1,4 @@
+# file: C:\Users\user\Documents\Data_projet\Projet_soutenance\preprocessing.py
+# hypothesis_version: 6.151.13
+
+['battery_soc', 'camera_power_W', 'crit', 'crit_high', 'crit_low', 'crit_medium', 'criticality', 'hour_cos', 'hour_sin', 'instruments_power_W', 'mission', 'mission_idle', 'mission_navigation', 'mission_phase', 'mission_return', 'motor_power_W', 'power_derivative', 'solar_irradiance', 'solar_power_W', 'total_power_W']

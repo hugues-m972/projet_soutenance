@@ -1,0 +1,4 @@
+# file: C:\Users\user\Documents\Data_projet\Projet_soutenance\prediction.py
+# hypothesis_version: 6.151.13
+
+['mae', 'rmse', 'total_power_W']

@@ -1,0 +1,4 @@
+# file: C:\Users\user\Documents\Data_projet\Projet_soutenance\config.py
+# hypothesis_version: 6.151.13
+
+[500, '#00B4D8', '#00C853', '#06D6A0', '#3A0CA3', '#4CC9F0', '#7209B7', '#90E0EF', '#F72585', '#FF4B4B', '#FF6B6B', '#FFA500', '#FFD60A', 'battery_soc', 'camera_power_W', 'future_power', 'instruments_power_W', 'lstm_pred', 'motor_power_W', 'other_power_W', 'scaler_X_final.pkl', 'scaler_y_final.pkl', 'solar_power_W', 'total_power_W']
